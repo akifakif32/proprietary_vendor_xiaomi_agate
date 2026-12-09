@@ -10,7 +10,6 @@ AB_OTA_PARTITIONS += \
     dpm \
     dtbo \
     gz \
-    lk \
     mcupm \
     md1img \
     mitee \
