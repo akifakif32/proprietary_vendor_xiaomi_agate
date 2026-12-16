@@ -463,6 +463,7 @@ PRODUCT_PACKAGES += \
     libaibc_tuning \
     libaibc_tuning_p2 \
     libaibc_tuning_p3 \
+    libaidepth_tuning \
     libainrcore \
     libalCFR \
     libalLDC \
