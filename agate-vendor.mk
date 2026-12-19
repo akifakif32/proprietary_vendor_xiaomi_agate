@@ -66,7 +66,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/agate/proprietary/vendor/etc/camera/miai_hdr_config.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/miai_hdr_config.yaml \
     vendor/xiaomi/agate/proprietary/vendor/etc/camera/reiddetv2.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/reiddetv2.bin \
     vendor/xiaomi/agate/proprietary/vendor/etc/camera/reiddetv2_apu_cache.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/reiddetv2_apu_cache.bin \
-    vendor/xiaomi/agate/proprietary/vendor/etc/camera/reiddetv2_ocl_kernel.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/reiddetv2_ocl_kernel.bin \
     vendor/xiaomi/agate/proprietary/vendor/etc/camera/reiddetv2_ocl_param.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/reiddetv2_ocl_param.bin \
     vendor/xiaomi/agate/proprietary/vendor/etc/camera/sceneDetection.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/sceneDetection.xml \
     vendor/xiaomi/agate/proprietary/vendor/etc/camera/sr_params.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/sr_params.xml \
