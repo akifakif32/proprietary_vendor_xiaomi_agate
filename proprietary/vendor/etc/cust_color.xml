@@ -18,13 +18,13 @@
             <u4ColorLUT>0</u4ColorLUT>
         </Index_0>
         <Index_1>
-            <u4SHPGain>0</u4SHPGain>
-            <u4SatGain>50</u4SatGain>
+            <u4SHPGain>8</u4SHPGain>
+            <u4SatGain>0</u4SatGain>
             <u4PartialY>0</u4PartialY>
-            <u4HueAdj>4 3 3 3</u4HueAdj>
-            <u4SatAdj>3 3 3 3</u4SatAdj>
-            <u4Contrast>50</u4Contrast>
-            <u4Brightness>255</u4Brightness>
+            <u4HueAdj>0 0 0 0</u4HueAdj>
+            <u4SatAdj>0 0 0 0</u4SatAdj>
+            <u4Contrast>0</u4Contrast>
+            <u4Brightness>0</u4Brightness>
             <u4Ccorr>0</u4Ccorr>
             <u4ColorLUT>0</u4ColorLUT>
         </Index_1>
