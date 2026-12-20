@@ -84,6 +84,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/agate/proprietary/vendor/etc/camera/xiaomi/thirdpartysnapshot.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/xiaomi/thirdpartysnapshot.json \
     vendor/xiaomi/agate/proprietary/vendor/etc/camera/xiaomi/uwsuperlowlightshot.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/xiaomi/uwsuperlowlightshot.json \
     vendor/xiaomi/agate/proprietary/vendor/etc/cust_color.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color.xml \
+    vendor/xiaomi/agate/proprietary/vendor/etc/cust_color_shp1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color_shp1.xml \
+    vendor/xiaomi/agate/proprietary/vendor/etc/cust_color_shp16.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color_shp16.xml \
+    vendor/xiaomi/agate/proprietary/vendor/etc/cust_color_shp2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color_shp2.xml \
+    vendor/xiaomi/agate/proprietary/vendor/etc/cust_color_shp3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color_shp3.xml \
+    vendor/xiaomi/agate/proprietary/vendor/etc/cust_color_shp4.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color_shp4.xml \
+    vendor/xiaomi/agate/proprietary/vendor/etc/cust_color_shp5.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color_shp5.xml \
     vendor/xiaomi/agate/proprietary/vendor/etc/cust_silky_brightness.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_silky_brightness.xml \
     vendor/xiaomi/agate/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
     vendor/xiaomi/agate/proprietary/vendor/etc/mdss_dsi_k11t_42_02_0a_dsc_cmd_mi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mdss_dsi_k11t_42_02_0a_dsc_cmd_mi.xml \
