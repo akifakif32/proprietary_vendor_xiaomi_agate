@@ -9,6 +9,7 @@ AB_OTA_PARTITIONS += \
     cam_vpu3 \
     dpm \
     gz \
+    lk \
     mcupm \
     md1img \
     mitee \
